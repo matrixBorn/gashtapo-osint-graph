@@ -1,0 +1,50 @@
+{
+  "interactions": [
+    {
+      "source": "reddit:user1",
+      "target": "reddit:user2",
+      "platform": "reddit",
+      "relation": "mentions",
+      "timestamp": "2025-02-01T10:00:00Z",
+      "weight": 2,
+      "source_url": "https://example.invalid/post/1"
+    },
+    {
+      "source": "reddit:user2",
+      "target": "telegram:channel1",
+      "platform": "reddit",
+      "relation": "links_to",
+      "timestamp": "2025-02-02T11:00:00Z",
+      "weight": 1,
+      "source_url": "https://example.invalid/post/2"
+    },
+    {
+      "source": "telegram:channel1",
+      "target": "telegram:channel2",
+      "platform": "telegram",
+      "relation": "forwards_to",
+      "timestamp": "2025-02-03T12:00:00Z",
+      "weight": 3,
+      "source_url": "https://example.invalid/channel/1"
+    },
+    {
+      "source": "reddit:user1",
+      "target": "reddit:user2",
+      "platform": "reddit",
+      "relation": "mentions",
+      "timestamp": "2025-02-05T08:00:00Z",
+      "weight": 1,
+      "source_url": "https://example.invalid/post/3"
+    },
+    {
+      "source": "telegram:channel2",
+      "target": "reddit:user1",
+      "platform": "telegram",
+      "relation": "links_to",
+      "timestamp": "2025-02-06T09:30:00Z",
+      "weight": 0,
+      "source_url": "https://example.invalid/channel/2"
+    }
+  ]
+}
+
