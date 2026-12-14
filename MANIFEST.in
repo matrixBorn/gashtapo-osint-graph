@@ -1,0 +1,6 @@
+include README.md
+include sample.json
+include requirements.txt
+include requirements-dev.txt
+include requirements-optional.txt
+recursive-include tests *.py
