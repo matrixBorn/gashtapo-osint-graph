@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gashtapo-osint-graph"
+version = "0.1.0"
+description = "Offline interaction graph analysis for public or authorized data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "networkx>=3.2,<4",
+  "python-louvain>=0.16,<0.17",
+]
+keywords = ["osint", "graph-analysis", "networkx", "pagerank", "louvain"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8,<4"]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+gashtapo = "osint_graph.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["osint_graph*"]
